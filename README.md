@@ -87,3 +87,17 @@ A collaborative academic assistant project. Contributed to the frontend and deve
 
 </tr>
 </table>
+
+<h2 align="center">⌘ TOOLKIT</h2>
+<p align="center"><sub>TOOLS I'M LEARNING AND WORKING WITH</sub></p>
+
+| AREA | TOOLS |
+|:---|:---|
+| **Languages** | Python · SQL · JavaScript |
+| **Data** | Excel · Power BI |
+| **Frontend** | HTML · CSS · React |
+| **Workflow** | Git · GitHub · VS Code |
+
+<p align="center">
+  <sub>Continuously expanding the toolkit through practical work.</sub>
+</p>
