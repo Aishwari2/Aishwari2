@@ -151,5 +151,9 @@ A collaborative academic assistant project. Contributed to the frontend and deve
 
 </div>
 
-**Open-source contribution:** [OpsiMate PR #1083 ↗](https://github.com/OpsiMate/OpsiMate/pull/1083)
+<div align="center">
+
+**[OPEN-SOURCE CONTRIBUTION · OPSIMATE PR #1083 ↗](https://github.com/OpsiMate/OpsiMate/pull/1083)**
+
+</div>
 
