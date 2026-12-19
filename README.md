@@ -15,3 +15,42 @@ I explore ideas, work with data, and build things that make problems easier to u
 `LEARNING` · `BUILDING` · `EXPERIMENTING`
 
 </div>
+
+<div align="center">
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <sub>01 / PRIMARY FOCUS</sub>
+      <br/>
+      <b>Data Analytics</b>
+      <br/>
+      <sub>Turning data into insights</sub>
+    </td>
+    <td align="center" width="50%">
+      <sub>02 / EXPLORING</sub>
+      <br/>
+      <b>Python · SQL · AI</b>
+      <br/>
+      <sub>Learning through practice</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <sub>03 / BUILDING</sub>
+      <br/>
+      <b>Projects & Open Source</b>
+      <br/>
+      <sub>Ideas into working solutions</sub>
+    </td>
+    <td align="center">
+      <sub>04 / CURRENT MODE</sub>
+      <br/>
+      <b>Learn → Experiment → Build</b>
+      <br/>
+      <sub>One step at a time</sub>
+    </td>
+  </tr>
+</table>
+
+</div>
