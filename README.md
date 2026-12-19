@@ -3,6 +3,12 @@
 </div>
 
 <div align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=2800&pause=1100&color=D9C9F5&center=true&vCenter=true&width=640&height=34&lines=%3E+turning+raw+data+into+clear+insights;%3E+building+practical+web+%26+AI+experiments;%3E+currently+exploring+analytics+%26+LLMs" alt="Typing SVG" />
+  </a>
+</div>
+
+<div align="center">
   <img src="https://img.shields.io/badge/BASED_IN-INDIA-24252F?style=flat-square&labelColor=D9C9F5" />
   <img src="https://img.shields.io/badge/FOCUS-DATA_ANALYTICS-24252F?style=flat-square&labelColor=D9C9F5" />
   <img src="https://img.shields.io/badge/STATUS-LEARNING_&_BUILDING-24252F?style=flat-square&labelColor=D9C9F5" />
