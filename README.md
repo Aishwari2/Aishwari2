@@ -126,8 +126,6 @@ I enjoy unpacking unfamiliar subjects, understanding how systems actually behave
       <img src="https://img.shields.io/badge/Excel-D9C9F5?style=flat-square&logo=microsoftexcel&logoColor=24252F"/>
       <img src="https://img.shields.io/badge/Power_BI-D9C9F5?style=flat-square&logo=powerbi&logoColor=24252F"/>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <sub><b>DEVELOPMENT</b></sub><br/><br/>
       <img src="https://img.shields.io/badge/HTML5-D9C9F5?style=flat-square&logo=html5&logoColor=24252F"/>
