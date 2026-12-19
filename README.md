@@ -110,9 +110,13 @@ I enjoy unpacking unfamiliar subjects, understanding how systems actually behave
 <br/>
 
 <!-- SECTION 04: Toolkit organized in a clean 2-column grid instead of a vertical stack -->
+<div align="center">
+
 ### `04` — My toolkit
 <sub>TOOLS I’VE WORKED WITH OR AM CURRENTLY LEARNING</sub>
-<div align="center">
+
+<br/><br/>
+
 <table>
   <tr>
     <td width="220" valign="top" align="center">
@@ -151,9 +155,8 @@ I enjoy unpacking unfamiliar subjects, understanding how systems actually behave
     </td>
   </tr>
 </table>
-</div>
-<br/>
 
+</div>
 <!-- SECTION 05 & 06: Side by side (Milestones on left, Beyond the repo on right) -->
 <table>
   <tr>
