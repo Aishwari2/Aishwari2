@@ -157,3 +157,19 @@ A collaborative academic assistant project. Contributed to the frontend and deve
 
 </div>
 
+<h2 align="center">⌘ ELSEWHERE ON THE INTERNET</h2>
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/aishwari-tokalwar">LINKEDIN</a>
+&nbsp; / &nbsp;
+<a href="https://www.kaggle.com/aishwaritokalwar">KAGGLE</a>
+&nbsp; / &nbsp;
+<a href="https://github.com/Aishwari2">GITHUB</a>
+
+<br/><br/>
+
+<sub>Interested in meaningful collaborations, interesting problems and ideas worth exploring.</sub>
+
+</div>
+
