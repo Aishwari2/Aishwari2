@@ -173,3 +173,11 @@ A collaborative academic assistant project. Contributed to the frontend and deve
 
 </div>
 
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=24252F&height=2&section=footer" width="100%"/>
+
+<sub>BUILT WITH CURIOSITY · IMPROVED THROUGH EXPERIMENTATION</sub>
+
+</div>
+
