@@ -1,11 +1,13 @@
+
 <div align="center">
 
-# Hi, I'm Aishwari! 👋
+# Hey, I'm Aishwari! 👋
 
-### `Data · Technology · Ideas`
+### `DATA` · `TECHNOLOGY` · `IDEAS`
 
-IT Engineering student exploring data analytics, AI,
-software development, and the art of building useful things.
+Information Technology student | Aspiring Data Analyst | Multidisciplinary Builder
+
+*Exploring ideas, solving problems, and building useful things through technology.*
 
 <br/>
 
