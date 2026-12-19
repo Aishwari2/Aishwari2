@@ -117,3 +117,39 @@ A collaborative academic assistant project. Contributed to the frontend and deve
 <sub>Continuously expanding the toolkit through practical work.</sub>
 
 </div>
+
+<h2 align="center">⌘ MILESTONES</h2>
+<p align="center"><sub>EXPERIENCES THAT SHAPED MY JOURNEY</sub></p>
+
+<div align="center">
+
+<table>
+<tr>
+<td align="center" width="33%">
+<b>TOP 11</b>
+<br/>
+<sub>Innov8 Hackathon</sub>
+<br/>
+<sub>Avalon Techfest 2026</sub>
+</td>
+<td align="center" width="33%">
+<b>TOP 200</b>
+<br/>
+<sub>Paranox 2.0</sub>
+<br/>
+<sub>Team achievement</sub>
+</td>
+<td align="center" width="33%">
+<b>MERGED PR</b>
+<br/>
+<sub>OpsiMate</sub>
+<br/>
+<sub>Open-source contribution</sub>
+</td>
+</tr>
+</table>
+
+</div>
+
+**Open-source contribution:** [OpsiMate PR #1083 ↗](https://github.com/OpsiMate/OpsiMate/pull/1083)
+
