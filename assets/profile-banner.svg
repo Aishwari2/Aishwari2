@@ -43,3 +43,18 @@
   <path d="M72 294 H490" stroke="#B9A9D5" stroke-width="1" opacity=".3"/>
   <rect x="1090" y="305" width="38" height="3" rx="1.5" fill="#D9C9F5"/>
 </svg>
+<div align="center">
+  <img src="./assets/profile-banner.svg" width="100%" alt="Aishwari's profile banner"/>
+</div>
+
+<div align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=1000&color=D9C9F5&center=true&vCenter=true&width=600&height=35&lines=Data+Analytics+%C2%B7+Python+%C2%B7+SQL+%C2%B7+AI;Turning+raw+data+into+clear+insights;Building+practical+web+%26+AI+experiments" alt="Typing SVG" />
+  </a>
+</div>
+
+<div align="center">
+  <img src="https://img.shields.io/badge/BASED_IN-INDIA-24252F?style=flat-square&labelColor=D9C9F5" />
+  <img src="https://img.shields.io/badge/FOCUS-DATA_ANALYTICS-24252F?style=flat-square&labelColor=D9C9F5" />
+  <img src="https://img.shields.io/badge/STATUS-LEARNING_&_BUILDING-24252F?style=flat-square&labelColor=D9C9F5" />
+</div>
