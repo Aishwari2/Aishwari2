@@ -90,7 +90,7 @@ I enjoy unpacking unfamiliar subjects, understanding how systems actually behave
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <sub>`02` · SOFTWARE · </sub><br/>
+      <sub>`02` · SOFTWARE · WEB APP</sub><br/>
       <b>Datastraw Smart Roster</b><br/><br/>
       A smart roster management system built as part of a collaborative hackathon experience, focused on scheduling clarity and conflict handling.<br/><br/>
       <code>PROBLEM SOLVING</code> &nbsp; <code>SOFTWARE DEV</code><br/><br/>
@@ -109,7 +109,7 @@ I enjoy unpacking unfamiliar subjects, understanding how systems actually behave
 
 <br/>
 
-<!-- SECTION 04: Toolkit organized in a clean 2-column grid instead of a vertical stack -->
+<!-- SECTION 04: Toolkit — 4-column centered grid -->
 <div align="center">
 
 ### `04` — My toolkit
@@ -157,6 +157,9 @@ I enjoy unpacking unfamiliar subjects, understanding how systems actually behave
 </table>
 
 </div>
+
+<br/>
+
 <!-- SECTION 05 & 06: Side by side (Milestones on left, Beyond the repo on right) -->
 <table>
   <tr>
@@ -187,10 +190,30 @@ I’m also drawn to **science, mathematics, languages, astronomy, puzzles, and s
 
 <br/>
 
-<!-- SECTION 07: Clean centered footer -->
+<!-- SECTION 07: Live GitHub activity & contribution snake -->
 <div align="center">
 
-### `07` — Find me
+### `07` — GitHub activity
+<sub>LIVE STATS, STREAK & CONTRIBUTION GRAPH</sub>
+
+<br/><br/>
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Aishwari2&show_icons=true&hide_border=true&bg_color=24252F&title_color=D9C9F5&icon_color=D9C9F5&text_color=E2E8F0&ring_color=D9C9F5" alt="GitHub Stats" />
+&nbsp;&nbsp;
+<img height="165" src="https://streak-stats.demolab.com?user=Aishwari2&hide_border=true&background=24252F&ring=D9C9F5&fire=D9C9F5&currStreakLabel=D9C9F5&sideLabels=E2E8F0&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8" alt="GitHub Streak" />
+
+<br/><br/>
+
+<img src="https://raw.githubusercontent.com/Aishwari2/Aishwari2/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake" />
+
+</div>
+
+<br/>
+
+<!-- SECTION 08: Clean centered footer -->
+<div align="center">
+
+### `08` — Find me
 
 <a href="https://www.linkedin.com/in/aishwari-tokalwar">
   <img src="https://img.shields.io/badge/LINKEDIN-D9C9F5?style=for-the-badge&logo=linkedin&logoColor=24252F"/>
