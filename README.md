@@ -112,10 +112,10 @@ I enjoy unpacking unfamiliar subjects, understanding how systems actually behave
 <!-- SECTION 04: Toolkit organized in a clean 2-column grid instead of a vertical stack -->
 ### `04` — My toolkit
 <sub>TOOLS I’VE WORKED WITH OR AM CURRENTLY LEARNING</sub>
-
-<table width="100%" cellspacing="16" cellpadding="14">
+<div align="center">
+<table>
   <tr>
-    <td width="25%" valign="top" align="center">
+    <td width="220" valign="top" align="center">
       <sub><b>LANGUAGES</b></sub>
       <br/><br/>
       <img src="https://img.shields.io/badge/Python-D9C9F5?style=flat-square&logo=python&logoColor=24252F"/>
@@ -124,14 +124,14 @@ I enjoy unpacking unfamiliar subjects, understanding how systems actually behave
       <br/><br/>
       <img src="https://img.shields.io/badge/JavaScript-D9C9F5?style=flat-square&logo=javascript&logoColor=24252F"/>
     </td>
-    <td width="25%" valign="top" align="center">
-      <sub><b>DATA & VISUALIZATION</b></sub>
+    <td width="220" valign="top" align="center">
+      <sub><b>DATA &amp; VISUALIZATION</b></sub>
       <br/><br/>
       <img src="https://img.shields.io/badge/Excel-D9C9F5?style=flat-square&logo=microsoftexcel&logoColor=24252F"/>
       <br/><br/>
       <img src="https://img.shields.io/badge/Power_BI-D9C9F5?style=flat-square&logo=powerbi&logoColor=24252F"/>
     </td>
-    <td width="25%" valign="top" align="center">
+    <td width="220" valign="top" align="center">
       <sub><b>DEVELOPMENT</b></sub>
       <br/><br/>
       <img src="https://img.shields.io/badge/HTML5-D9C9F5?style=flat-square&logo=html5&logoColor=24252F"/>
@@ -140,7 +140,7 @@ I enjoy unpacking unfamiliar subjects, understanding how systems actually behave
       <br/><br/>
       <img src="https://img.shields.io/badge/React-D9C9F5?style=flat-square&logo=react&logoColor=24252F"/>
     </td>
-    <td width="25%" valign="top" align="center">
+    <td width="220" valign="top" align="center">
       <sub><b>WORKFLOW</b></sub>
       <br/><br/>
       <img src="https://img.shields.io/badge/Git-D9C9F5?style=flat-square&logo=git&logoColor=24252F"/>
@@ -151,7 +151,7 @@ I enjoy unpacking unfamiliar subjects, understanding how systems actually behave
     </td>
   </tr>
 </table>
-
+</div>
 <br/>
 
 <!-- SECTION 05 & 06: Side by side (Milestones on left, Beyond the repo on right) -->
