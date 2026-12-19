@@ -113,29 +113,29 @@ I enjoy unpacking unfamiliar subjects, understanding how systems actually behave
 ### `04` — My toolkit
 <sub>TOOLS I’VE WORKED WITH OR AM CURRENTLY LEARNING</sub>
 
-<table>
+<table width="100%">
   <tr>
-    <td width="50%" valign="top">
+    <td width="25%" valign="top" align="center">
       <sub><b>LANGUAGES</b></sub><br/><br/>
-      <img src="https://img.shields.io/badge/Python-D9C9F5?style=flat-square&logo=python&logoColor=24252F"/>
-      <img src="https://img.shields.io/badge/SQL-D9C9F5?style=flat-square&logo=postgresql&logoColor=24252F"/>
+      <img src="https://img.shields.io/badge/Python-D9C9F5?style=flat-square&logo=python&logoColor=24252F"/><br/>
+      <img src="https://img.shields.io/badge/SQL-D9C9F5?style=flat-square&logo=postgresql&logoColor=24252F"/><br/>
       <img src="https://img.shields.io/badge/JavaScript-D9C9F5?style=flat-square&logo=javascript&logoColor=24252F"/>
     </td>
-    <td width="50%" valign="top">
+    <td width="25%" valign="top" align="center">
       <sub><b>DATA & VISUALIZATION</b></sub><br/><br/>
-      <img src="https://img.shields.io/badge/Excel-D9C9F5?style=flat-square&logo=microsoftexcel&logoColor=24252F"/>
+      <img src="https://img.shields.io/badge/Excel-D9C9F5?style=flat-square&logo=microsoftexcel&logoColor=24252F"/><br/>
       <img src="https://img.shields.io/badge/Power_BI-D9C9F5?style=flat-square&logo=powerbi&logoColor=24252F"/>
     </td>
-    <td width="50%" valign="top">
+    <td width="25%" valign="top" align="center">
       <sub><b>DEVELOPMENT</b></sub><br/><br/>
-      <img src="https://img.shields.io/badge/HTML5-D9C9F5?style=flat-square&logo=html5&logoColor=24252F"/>
-      <img src="https://img.shields.io/badge/CSS3-D9C9F5?style=flat-square&logo=css3&logoColor=24252F"/>
+      <img src="https://img.shields.io/badge/HTML5-D9C9F5?style=flat-square&logo=html5&logoColor=24252F"/><br/>
+      <img src="https://img.shields.io/badge/CSS3-D9C9F5?style=flat-square&logo=css3&logoColor=24252F"/><br/>
       <img src="https://img.shields.io/badge/React-D9C9F5?style=flat-square&logo=react&logoColor=24252F"/>
     </td>
-    <td width="50%" valign="top">
+    <td width="25%" valign="top" align="center">
       <sub><b>WORKFLOW</b></sub><br/><br/>
-      <img src="https://img.shields.io/badge/Git-D9C9F5?style=flat-square&logo=git&logoColor=24252F"/>
-      <img src="https://img.shields.io/badge/GitHub-D9C9F5?style=flat-square&logo=github&logoColor=24252F"/>
+      <img src="https://img.shields.io/badge/Git-D9C9F5?style=flat-square&logo=git&logoColor=24252F"/><br/>
+      <img src="https://img.shields.io/badge/GitHub-D9C9F5?style=flat-square&logo=github&logoColor=24252F"/><br/>
       <img src="https://img.shields.io/badge/VS_Code-D9C9F5?style=flat-square&logo=visualstudiocode&logoColor=24252F"/>
     </td>
   </tr>
