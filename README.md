@@ -90,7 +90,7 @@ I enjoy unpacking unfamiliar subjects, understanding how systems actually behave
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <sub>`02` · SOFTWARE · HACKATHON</sub><br/>
+      <sub>`02` · SOFTWARE · </sub><br/>
       <b>Datastraw Smart Roster</b><br/><br/>
       A smart roster management system built as part of a collaborative hackathon experience, focused on scheduling clarity and conflict handling.<br/><br/>
       <code>PROBLEM SOLVING</code> &nbsp; <code>SOFTWARE DEV</code><br/><br/>
