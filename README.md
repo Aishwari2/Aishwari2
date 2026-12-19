@@ -1,251 +1,202 @@
-
 <div align="center">
   <img src="./assets/profile-banner.svg" width="100%" alt="Aishwari's profile banner"/>
 </div>
 
-<br/>
-
 <div align="center">
-  <p>
-    <img src="https://img.shields.io/badge/BASED_IN-INDIA-24252F?style=flat-square&labelColor=D9C9F5" />
-    <img src="https://img.shields.io/badge/FOCUS-DATA_ANALYTICS-24252F?style=flat-square&labelColor=D9C9F5" />
-    <img src="https://img.shields.io/badge/STATUS-LEARNING_&_BUILDING-24252F?style=flat-square&labelColor=D9C9F5" />
-  </p>
+  <img src="https://img.shields.io/badge/BASED_IN-INDIA-24252F?style=flat-square&labelColor=D9C9F5" />
+  <img src="https://img.shields.io/badge/FOCUS-DATA_ANALYTICS-24252F?style=flat-square&labelColor=D9C9F5" />
+  <img src="https://img.shields.io/badge/STATUS-LEARNING_&_BUILDING-24252F?style=flat-square&labelColor=D9C9F5" />
 </div>
 
 <br/>
 
-##  `01` / A little context
-
-I'm an Information Technology student interested in the intersection of **data, technology and problem-solving**.
-
-I like exploring unfamiliar subjects, understanding how things work, and turning interesting ideas into practical experiments.
-
-Currently putting most of my energy into data analytics, while exploring software development and AI along the way.
-
-<br/>
-
-## `02` / The workspace
-
+<!-- SECTION 01: Asymmetric split (bio on left, quick index on right) -->
 <table>
-<tr>
-<td width="50%" valign="top">
+  <tr>
+    <td width="64%" valign="top">
 
-**01 — ANALYSE**
+### `01` — A little context
 
-<sub>PRIMARY DIRECTION</sub>
+I’m an Information Technology student drawn to the intersection of **data, technology, and problem-solving**.
 
-Data Analytics
-
-Working with data to uncover patterns, answer questions and communicate insights.
+I enjoy unpacking unfamiliar subjects, understanding how systems actually behave, and turning loose ideas into practical experiments. Right now, most of my energy goes into **data analytics**, while building out software and AI projects along the way.
 
 </td>
-<td width="50%" valign="top">
+    <td width="36%" valign="top">
 
-**02 — EXPLORE**
+<sub>**NOW / AT A GLANCE**</sub>
 
-<sub>TECHNICAL INTERESTS</sub>
-
-Python · SQL · AI
-
-Learning tools and concepts through hands-on practice.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**03 — CREATE**
-
-<sub>IN PROGRESS</sub>
-
-Projects & Open Source
-
-Building, experimenting and contributing.
+`→` **Primary** · Data Analytics  
+`→` **Stack** · Python, SQL, JS  
+`→` **Open to** · Collabs & ideas  
+`→` **Location** · India (IST)  
 
 </td>
-<td width="50%" valign="top">
-
-**04 — DISCOVER**
-
-<sub>OUTSIDE THE CODE</sub>
-
-Science · Mathematics · Languages
-
-Collecting questions, connections and interesting ideas.
-
-</td>
-</tr>
+  </tr>
 </table>
 
 <br/>
 
-## `03` / Selected experiments
+<!-- SECTION 02: 2x2 Bento workspace with visual hierarchy -->
+### `02` — The workspace
 
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <sub>`01` · PRIMARY DIRECTION</sub><br/>
+      <b>Analyse</b><br/><br/>
+      Working with data to uncover patterns, ask sharper questions, and turn raw tables into clear insights.
+    </td>
+    <td width="50%" valign="top">
+      <sub>`02` · TECHNICAL INTERESTS</sub><br/>
+      <b>Explore</b><br/><br/>
+      Python · SQL · AI<br/>
+      Learning tools and mental models through hands-on experimentation.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <sub>`03` · IN PROGRESS</sub><br/>
+      <b>Create</b><br/><br/>
+      Projects & Open Source<br/>
+      Shipping small web tools, participating in hackathons, and contributing tests.
+    </td>
+    <td width="50%" valign="top">
+      <sub>`04` · OUTSIDE THE CODE</sub><br/>
+      <b>Discover</b><br/><br/>
+      Science · Mathematics · Languages<br/>
+      Collecting questions, unexpected connections, and good ideas.
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+<!-- SECTION 03: Projects — 1 spotlight card on top, 2 side-by-side below -->
+### `03` — Selected experiments
 <sub>PROJECTS, COLLABORATIONS & THINGS BROUGHT TO LIFE</sub>
 
-<br/>
-
 <table>
-<tr>
-<td width="100%">
-
-**01 / LITTLE LIFE**
-
-<sub>PERSONAL PRODUCTIVITY · WEB PROJECT</sub>
-
-A personal productivity space for managing tasks, study sessions and daily reflections.
-
-`PRODUCTIVITY` `WEB DEVELOPMENT`
-
-[VIEW SOURCE ↗](https://github.com/Aishwari2/personal-life-api) &nbsp; · &nbsp; [OPEN LIVE PROJECT ↗](https://frontend-sooty-xi-4qehhiblqb.vercel.app/)
-
-</td>
-</tr>
-<tr>
-<td width="100%">
-
-**02 / DATASTRAW SMART ROSTER**
-
-<sub>SOFTWARE PROJECT · HACKATHON</sub>
-
-A smart roster management project developed as part of a collaborative hackathon experience.
-
-`PROBLEM SOLVING` `SOFTWARE DEVELOPMENT`
-
-[VIEW SOURCE ↗](https://github.com/Aishwari2/datastraw-smart-roster) &nbsp; · &nbsp; [OPEN LIVE PROJECT ↗](https://datastraw-smart-roster-6vi2.onrender.com/)
-
-</td>
-</tr>
-<tr>
-<td width="100%">
-
-**03 / RESEARCHFLOW AI**
-
-<sub>COLLABORATIVE PROJECT · AI</sub>
-
-An academic assistant project. Contributed to the frontend and development of five academic agents.
-
-`AI` `COLLABORATION` `ACADEMIC TECHNOLOGY`
-
-[EXPLORE REPOSITORY ↗](https://github.com/DevkarSakshi/researchflow-ai)
-
-</td>
-</tr>
+  <tr>
+    <td colspan="2" width="100%" valign="top">
+      <sub>`01` · PERSONAL PRODUCTIVITY · WEB PROJECT</sub><br/>
+      <b>Little Life</b><br/><br/>
+      A personal productivity space for managing tasks, study sessions, and daily reflections — designed to keep everyday planning calm and structured.<br/><br/>
+      <code>PRODUCTIVITY</code> &nbsp; <code>WEB DEVELOPMENT</code><br/><br/>
+      <a href="https://github.com/Aishwari2/personal-life-api"><img src="https://img.shields.io/badge/VIEW_SOURCE-24252F?style=flat-square" alt="View Source"/></a>
+      &nbsp;
+      <a href="https://frontend-sooty-xi-4qehhiblqb.vercel.app/"><img src="https://img.shields.io/badge/OPEN_LIVE_PROJECT-D9C9F5?style=flat-square&logoColor=24252F" alt="Live Project"/></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <sub>`02` · SOFTWARE · HACKATHON</sub><br/>
+      <b>Datastraw Smart Roster</b><br/><br/>
+      A smart roster management system built as part of a collaborative hackathon experience, focused on scheduling clarity and conflict handling.<br/><br/>
+      <code>PROBLEM SOLVING</code> &nbsp; <code>SOFTWARE DEV</code><br/><br/>
+      <a href="https://github.com/Aishwari2/datastraw-smart-roster"><b>Source ↗</b></a> &nbsp; · &nbsp;
+      <a href="https://datastraw-smart-roster-6vi2.onrender.com/"><b>Live ↗</b></a>
+    </td>
+    <td width="50%" valign="top">
+      <sub>`03` · COLLABORATIVE · AI</sub><br/>
+      <b>ResearchFlow AI</b><br/><br/>
+      An academic assistant project. Contributed to the frontend and the development of five academic agents for research workflows.<br/><br/>
+      <code>AI</code> &nbsp; <code>COLLABORATION</code> &nbsp; <code>EDTECH</code><br/><br/>
+      <a href="https://github.com/DevkarSakshi/researchflow-ai"><b>Explore Repository ↗</b></a>
+    </td>
+  </tr>
 </table>
 
 <br/>
 
-## `04` / My toolkit
-
-<sub>TOOLS I'VE WORKED WITH OR AM CURRENTLY LEARNING</sub>
-
-<div align="center">
-
-**LANGUAGES**
-
-<img src="https://img.shields.io/badge/Python-D9C9F5?style=flat-square&logo=python&logoColor=24252F"/>
-<img src="https://img.shields.io/badge/SQL-D9C9F5?style=flat-square&logo=postgresql&logoColor=24252F"/>
-<img src="https://img.shields.io/badge/JavaScript-D9C9F5?style=flat-square&logo=javascript&logoColor=24252F"/>
-
-<br/>
-
-**DATA & VISUALIZATION**
-
-<img src="https://img.shields.io/badge/Excel-D9C9F5?style=flat-square&logo=microsoftexcel&logoColor=24252F"/>
-<img src="https://img.shields.io/badge/Power_BI-D9C9F5?style=flat-square&logo=powerbi&logoColor=24252F"/>
-
-<br/>
-
-**DEVELOPMENT**
-
-<img src="https://img.shields.io/badge/HTML5-D9C9F5?style=flat-square&logo=html5&logoColor=24252F"/>
-<img src="https://img.shields.io/badge/CSS3-D9C9F5?style=flat-square&logo=css3&logoColor=24252F"/>
-<img src="https://img.shields.io/badge/React-D9C9F5?style=flat-square&logo=react&logoColor=24252F"/>
-
-<br/>
-
-**WORKFLOW**
-
-<img src="https://img.shields.io/badge/Git-D9C9F5?style=flat-square&logo=git&logoColor=24252F"/>
-<img src="https://img.shields.io/badge/GitHub-D9C9F5?style=flat-square&logo=github&logoColor=24252F"/>
-<img src="https://img.shields.io/badge/VS_Code-D9C9F5?style=flat-square&logo=visualstudiocode&logoColor=24252F"/>
-
-</div>
-
-<br/>
-
-## `05` / Milestones & contributions
+<!-- SECTION 04: Toolkit organized in a clean 2-column grid instead of a vertical stack -->
+### `04` — My toolkit
+<sub>TOOLS I’VE WORKED WITH OR AM CURRENTLY LEARNING</sub>
 
 <table>
-<tr>
-<td valign="top" width="50%">
-
-**01 — INNOV8 2026**
-
-Top 11 finalist
-
-Avalon Techfest
-
-</td>
-<td valign="top" width="50%">
-
-**02 — PARANOX 2.0**
-
-Top 200 teams
-
-Team achievement
-
-</td>
-</tr>
-<tr>
-<td colspan="2">
-
-**03 — OPEN SOURCE**
-
-Contributed unit tests for `RetentionRepository` in OpsiMate.
-
-[VIEW MERGED PULL REQUEST #1083 ↗](https://github.com/OpsiMate/OpsiMate/pull/1083)
-
-</td>
-</tr>
+  <tr>
+    <td width="50%" valign="top">
+      <sub><b>LANGUAGES</b></sub><br/><br/>
+      <img src="https://img.shields.io/badge/Python-D9C9F5?style=flat-square&logo=python&logoColor=24252F"/>
+      <img src="https://img.shields.io/badge/SQL-D9C9F5?style=flat-square&logo=postgresql&logoColor=24252F"/>
+      <img src="https://img.shields.io/badge/JavaScript-D9C9F5?style=flat-square&logo=javascript&logoColor=24252F"/>
+    </td>
+    <td width="50%" valign="top">
+      <sub><b>DATA & VISUALIZATION</b></sub><br/><br/>
+      <img src="https://img.shields.io/badge/Excel-D9C9F5?style=flat-square&logo=microsoftexcel&logoColor=24252F"/>
+      <img src="https://img.shields.io/badge/Power_BI-D9C9F5?style=flat-square&logo=powerbi&logoColor=24252F"/>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <sub><b>DEVELOPMENT</b></sub><br/><br/>
+      <img src="https://img.shields.io/badge/HTML5-D9C9F5?style=flat-square&logo=html5&logoColor=24252F"/>
+      <img src="https://img.shields.io/badge/CSS3-D9C9F5?style=flat-square&logo=css3&logoColor=24252F"/>
+      <img src="https://img.shields.io/badge/React-D9C9F5?style=flat-square&logo=react&logoColor=24252F"/>
+    </td>
+    <td width="50%" valign="top">
+      <sub><b>WORKFLOW</b></sub><br/><br/>
+      <img src="https://img.shields.io/badge/Git-D9C9F5?style=flat-square&logo=git&logoColor=24252F"/>
+      <img src="https://img.shields.io/badge/GitHub-D9C9F5?style=flat-square&logo=github&logoColor=24252F"/>
+      <img src="https://img.shields.io/badge/VS_Code-D9C9F5?style=flat-square&logo=visualstudiocode&logoColor=24252F"/>
+    </td>
+  </tr>
 </table>
 
 <br/>
 
-## `06` / Beyond the repository
+<!-- SECTION 05 & 06: Side by side (Milestones on left, Beyond the repo on right) -->
+<table>
+  <tr>
+    <td width="58%" valign="top">
+
+### `05` — Milestones & contributions
+
+| Milestone | Highlight |
+| :--- | :--- |
+| **INNOV8 2026** | Top 11 finalist · Avalon Techfest |
+| **Paranox 2.0** | Top 200 teams · Team achievement |
+| **Open Source** | Unit tests for `RetentionRepository` in OpsiMate ([PR #1083 ↗](https://github.com/OpsiMate/OpsiMate/pull/1083)) |
+
+</td>
+    <td width="42%" valign="top">
+
+### `06` — Beyond the repo
 
 Not everything interesting happens in an IDE.
 
-I'm also interested in science, mathematics, languages, astronomy, puzzles, strategy and the little details that make ordinary things fascinating.
+I’m also drawn to **science, mathematics, languages, astronomy, puzzles, and strategy** — and the little details that make ordinary things fascinating.
 
-A growing collection of things to learn, questions to investigate and skills to develop.
+<sub>A growing collection of things to learn & questions to chase.</sub>
+
+</td>
+  </tr>
+</table>
 
 <br/>
 
-## `07` / Find me
-
+<!-- SECTION 07: Clean centered footer -->
 <div align="center">
 
+### `07` — Find me
+
 <a href="https://www.linkedin.com/in/aishwari-tokalwar">
-<img src="https://img.shields.io/badge/LINKEDIN-D9C9F5?style=for-the-badge&logo=linkedin&logoColor=24252F"/>
+  <img src="https://img.shields.io/badge/LINKEDIN-D9C9F5?style=for-the-badge&logo=linkedin&logoColor=24252F"/>
 </a>
+&nbsp;
 <a href="https://www.kaggle.com/aishwaritokalwar">
-<img src="https://img.shields.io/badge/KAGGLE-D9C9F5?style=for-the-badge&logo=kaggle&logoColor=24252F"/>
+  <img src="https://img.shields.io/badge/KAGGLE-D9C9F5?style=for-the-badge&logo=kaggle&logoColor=24252F"/>
 </a>
+&nbsp;
 <a href="mailto:aishtokalwar@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-D9C9F5?style=for-the-badge&logo=gmail&logoColor=24252F"/>
+  <img src="https://img.shields.io/badge/EMAIL-D9C9F5?style=for-the-badge&logo=gmail&logoColor=24252F"/>
 </a>
 
 <br/><br/>
 
 <sub>OPEN TO INTERESTING PROBLEMS, COLLABORATIONS & IDEAS.</sub>
 
-</div>
-
-<br/>
-
-<div align="center">
+<br/><br/>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=24252F&height=3&section=footer" width="100%"/>
 
