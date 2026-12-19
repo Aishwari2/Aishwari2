@@ -54,3 +54,40 @@ I explore ideas, work with data, and build things that make problems easier to u
 </table>
 
 </div>
+
+<h2 align="center">⌘ SELECTED WORK</h2>
+<p align="center"><sub>A FEW THINGS I'VE BEEN WORKING ON</sub></p>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 01. Little Life
+
+A personal productivity space for tracking study sessions, tasks and daily reflections.
+
+<a href="https://github.com/Aishwari2/personal-life-api">SOURCE CODE ↗</a> · <a href="https://frontend-sooty-xi-4qehhiblqb.vercel.app/">LIVE DEMO ↗</a>
+
+</td>
+<td width="50%" valign="top">
+
+### 02. DataStraw Smart Roster
+
+A smart roster management project built during my exploration of practical software solutions.
+
+<a href="https://github.com/Aishwari2/datastraw-smart-roster">SOURCE CODE ↗</a> · <a href="https://datastraw-smart-roster-6vi2.onrender.com/">LIVE DEMO ↗</a>
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+### 03. ResearchFlow AI
+
+A collaborative academic assistant project. Contributed to the frontend and development of five academic agents.
+
+<a href="https://github.com/DevkarSakshi/researchflow-ai">EXPLORE REPOSITORY ↗</a>
+
+</td>
+</tr>
+</table>
