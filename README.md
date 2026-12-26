@@ -100,17 +100,5 @@ open_to:    ["Open Source", "Internships (Remote / Mumbai)", "Collaborations"]
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote" />
 </div>
 
-<br />
-
-<div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote" />
-</div>
-
-<br />
-
-<div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote" />
-</div>
-
 <!-- Animated Footer Wave (Lavender) -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:C4B5FD,50:6D28D9,100:1E1B4B&height=110&section=footer&text=Made%20of%20curiosity%20%C2%B7%20Still%20a%20work%20in%20progress&fontSize=15&fontColor=FAF5FF&fontAlignY=70" alt="Footer Banner" />
