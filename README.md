@@ -10,6 +10,8 @@
 
 <br />
 
+[![GitHubCard](https://githubcard.com/Aishwari2.svg)](https://githubcard.com/Aishwari2/card?utm_source=github&utm_medium=readme)
+
 <details>
 <summary><b>Currently exploring</b></summary>
 <br />
@@ -120,8 +122,6 @@ open_to:    ["Open Source", "Internships (Remote / Mumbai)", "Collaborations"]
 <div align="center">
   <img src="https://wakatime.com/share/@074335ed-394e-4904-9ac2-2622cc1ebd94/0886af5e-ba50-4b8d-ba34-fed5c2da3ae2.svg" alt="WakaTime Coding Stats" width="100%" />
 </div>
-
-[![GitHubCard](https://githubcard.com/Aishwari2.svg)](https://githubcard.com/Aishwari2/card?utm_source=github&utm_medium=readme)
 
 <!-- Animated Footer Wave (Lavender) -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:C4B5FD,50:6D28D9,100:1E1B4B&height=110&section=footer&text=Made%20of%20curiosity%20%C2%B7%20Still%20a%20work%20in%20progress&fontSize=15&fontColor=FAF5FF&fontAlignY=70" alt="Footer Banner" />
