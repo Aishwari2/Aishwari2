@@ -98,3 +98,4 @@ Not everything interesting happens in an IDE. Outside of code, I’m drawn to **
 
 <!-- Animated Footer Wave -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:1E293B,100:0F172A&height=100&section=footer&text=Made%20of%20curiosity%20%C2%B7%20Still%20a%20work%20in%20progress&fontSize=15&fontColor=E2E8F0&fontAlignY=70" alt="Footer Banner" />
+```
