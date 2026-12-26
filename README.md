@@ -80,6 +80,10 @@ open_to:    ["Open Source", "Internships (Remote / Mumbai)", "Collaborations"]
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1E1B4B,50:A78BFA,100:1E1B4B&height=3&section=header" width="100%" alt="divider" />
 
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,mysql,ts,js,react,vitest,git,github,vscode&theme=dark" alt="My Toolkit" />
+</p>
+
 ### `05` — Live GitHub activity
 
 <div align="center">
