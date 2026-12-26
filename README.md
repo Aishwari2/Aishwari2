@@ -88,5 +88,13 @@ open_to:    ["Open Source", "Internships (Remote / Mumbai)", "Collaborations"]
 
 <br />
 
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Aishwari2/Aishwari2/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Aishwari2/Aishwari2/output/github-contribution-grid-snake.svg" />
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Aishwari2/Aishwari2/output/github-contribution-grid-snake.svg" />
+  </picture>
+</div>
+
 <!-- Animated Footer Wave (Lavender) -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:C4B5FD,50:6D28D9,100:1E1B4B&height=110&section=footer&text=Made%20of%20curiosity%20%C2%B7%20Still%20a%20work%20in%20progress&fontSize=15&fontColor=FAF5FF&fontAlignY=70" alt="Footer Banner" />
