@@ -82,9 +82,17 @@ open_to:    ["Open Source", "Internships (Remote / Mumbai)", "Collaborations"]
 
 ### `05` — Live GitHub activity
 
+### `05` — Live GitHub activity
+
 <div align="center">
-  <img height="170" src="https://ghstats.dev/api/card?username=Aishwari2&theme=tokyonight&hide_border=true&title_color=C4B5FD&icon_color=A78BFA&text_color=EDE9FE&bg_color=1E1B4B" alt="GitHub Stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Aishwari2&show_icons=true&hide_border=true&bg_color=1E1B4B&title_color=C4B5FD&icon_color=A78BFA&text_color=EDE9FE" alt="GitHub Stats" />
   <img height="170" src="https://streak-stats.demolab.com/?user=Aishwari2&theme=tokyonight&hide_border=true&background=1E1B4B&ring=A78BFA&fire=C4B5FD&currStreakLabel=C4B5FD&timezone=Asia/Kolkata" alt="GitHub Streak" />
+</div>
+
+<br />
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aishwari2&layout=compact&hide_border=true&bg_color=1E1B4B&title_color=C4B5FD&text_color=EDE9FE" alt="Top Languages" />
 </div>
 
 <br />
