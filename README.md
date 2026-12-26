@@ -96,6 +96,12 @@ open_to:    ["Open Source", "Internships (Remote / Mumbai)", "Collaborations"]
   </picture>
 </div>
 
+<br />
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Aishwari2&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=6" alt="GitHub Trophies" />
+</div>
+
 <div align="center">
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote" />
 </div>
