@@ -10,6 +10,17 @@
 
 <br />
 
+<details>
+<summary><b>Currently exploring</b></summary>
+<br />
+
+- Deepening **Data Analytics** workflows (SQL, Python, visual storytelling)
+- Contributing tests & bug fixes to open-source repos
+- Learning more about **AI agents** and **distributed systems**
+- Reading about astronomy, neuroscience, and philosophy
+
+</details>
+
 <!-- Social Badges (Lavender Palette) -->
 <p>
   <a href="https://www.linkedin.com/in/YOUR_LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-8B5CF6?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
