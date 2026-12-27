@@ -10,8 +10,6 @@
 
 <br />
 
-[![GitHubCard](https://githubcard.com/Aishwari2.svg)](https://githubcard.com/Aishwari2/card?utm_source=github&utm_medium=readme)
-
 <details>
 <summary><b>Currently exploring</b></summary>
 <br />
